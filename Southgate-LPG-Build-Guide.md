@@ -42,7 +42,15 @@ Be careful soldering here - the vactrol legs may inadvertently touch the capacit
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7759.jpg?raw=true)
 
+### Step 4: Trimmer Pots
+
+Attach the two trimmer pots. These have two tabs to help them stay in place; you'll want to gently bend these inward as you place them on the board, then slide in the three legs of the pot into place on the board. You don't need to solder these in place yet.
+
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7761.jpg?raw=true)
+
+### Step 5: Jacks
+
+Place the 6 jacks on the board. Temporarily place the front panel in place to help ensure these are in the correct orientation, add a piece of masking tape to hold the panel in place, then carefully turn the board over and solder the two trimmer pots and 6 jacks to the board.
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7762.jpg?raw=true)
 
