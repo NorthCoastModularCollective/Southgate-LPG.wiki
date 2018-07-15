@@ -58,8 +58,12 @@ Place the 6 jacks on the board. Temporarily place the front panel in place to he
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7764.jpg?raw=true)
 
-![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7766.jpg?raw=true)
+### Step 6: LEDs
+
+Remove the masking tape and front panel, then place the 2 LEDs into the board. Take careful note of the LED's orientation on the board. The long leg of the LED goes to the + (positive) indicator on the board. 
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7767.jpg?raw=true)
+
+Place the front panel back on and use it to adjust how far out the LEDs extend from the board. You may wish to have the LEDs slightly below the panel, flush with the panel, or you may wish the LEDs to stick out through the panel - it is entirely up to your taste. Once the LEDs are in the desired location, solder them in place.
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7769.jpg?raw=true)
