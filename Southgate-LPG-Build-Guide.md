@@ -1,5 +1,3 @@
-# Southgate LPG Build Guide
-
 ## Parts Overview
 
 For a complete list of the parts needed for this build, consult the [BOM](https://github.com/NorthCoastModularCollective/Southgate-LPG/tree/master/hardware). Here's a photo of everything laid out.
