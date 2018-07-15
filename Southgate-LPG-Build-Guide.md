@@ -28,9 +28,9 @@ IMPORTANT: The round dot on the vactrol indicates the - (negative) leg of the LE
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7750.jpg?raw=true)
 
-Place the LED side of the vactrol first, then flip the board over, splay the legs, and solder it in place.
-
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7751.jpg?raw=true)
+
+Place the LED side of the vactrol first, then flip the board over, splay the legs, and solder it in place.
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7755.jpg?raw=true)
 
