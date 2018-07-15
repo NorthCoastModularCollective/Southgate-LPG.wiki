@@ -36,6 +36,8 @@ Place the LED side of the vactrol first, then flip the board over, splay the leg
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7756.jpg?raw=true)
 
+Be careful soldering here - the vactrol legs may inadvertently touch the capacitor. You don't want to accidentally solder these two components together.
+
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7757.jpg?raw=true)
 
 ![](https://github.com/NorthCoastModularCollective/Southgate-LPG/blob/master/build_guide/IMG_7759.jpg?raw=true)
