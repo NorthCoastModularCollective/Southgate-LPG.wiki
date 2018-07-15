@@ -1,3 +1,3 @@
 # Southgate LPG Build Guide
 
-![](Southgate-LPG/build_guide/IMG_7744.jpg)
+![](https://raw.githubusercontent.com/NorthCoastModularCollective/Southgate-LPG/master/build_guide/IMG_7744.jpg)
