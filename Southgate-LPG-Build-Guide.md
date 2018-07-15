@@ -2,7 +2,7 @@
 
 ## Parts Overview
 
-For a complete list of the parts needed for this build, consult the BOM. Here's a photo of everything laid out.
+For a complete list of the parts needed for this build, consult the [BOM](https://github.com/NorthCoastModularCollective/Southgate-LPG/tree/master/hardware). Here's a photo of everything laid out.
 
 ![](https://raw.githubusercontent.com/NorthCoastModularCollective/Southgate-LPG/master/build_guide/IMG_7744.jpg)
 
